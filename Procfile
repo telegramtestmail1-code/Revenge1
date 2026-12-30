@@ -1,1 +1,1 @@
-worker: python Revenge_approve_persistent.py
+worker: python Revenge_admin_locked.py

@@ -1,1 +1,1 @@
-worker: python Revenge_admin_locked.py
+worker: python Revenge_afixed_help.py
